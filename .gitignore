@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+
+# Playwright browsers
+/playwright/.cache/
+/playwright-report/
+/test-results/
+/blob-report/
+
+# Test artifacts
+*.zip
+*.trace
+*.har
+
+# Environment variables
+.env
+.env.*
+
+# Logs
+logs
+*.log
+
+# Coverage
+coverage/
+
+# Build output
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# TypeScript
+*.tsbuildinfo
+
+# Test reports (PDF)
+*.pdf
+TestReport_*.pdf
